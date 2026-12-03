@@ -25,6 +25,11 @@ SyAgent collector over HTTPS.
 See [SECURITY.md](SECURITY.md) for the threat model, verification details, and
 vulnerability reporting guidance.
 
+## Setup Guides
+
+- [Monitor an Ubuntu VPS](https://syagent.com/guides/ubuntu-vps-monitoring/?utm_source=github&utm_medium=referral&utm_campaign=agent_readme)
+- [Monitor a CloudLinux hosting server](https://syagent.com/guides/cloudlinux-server-monitoring/?utm_source=github&utm_medium=referral&utm_campaign=agent_readme)
+
 ## Quick Installation
 
 Download the public installer from the GitHub `main` branch and run it with the
